@@ -6,12 +6,13 @@ How does congestion spread through a road network during the morning commute? ME
 
 ## Morning peak simulations
 
-Each animation compresses **06:00–09:00** into 33 seconds. Open both videos to compare when traffic builds up and how it disperses across the two networks.
+Each animation compresses **06:00–09:00** into 33 seconds. Compare how traffic builds up and disperses across the three networks.
 
 | Urban area | Simulation | What to look for |
 | --- | --- | --- |
 | Québec–Lévis | [Watch MP4 ↗](https://pouingne.github.io/academic-documents/Morning_Peak_Traffic_Dynamics_Quebec_Levis_WebLoop.mp4) | Follow traffic on the approaches to the St. Lawrence River crossings. |
 | Saguenay | [Watch MP4 ↗](https://pouingne.github.io/academic-documents/Morning_Peak_Traffic_Dynamics_Saguenay_WebLoop.mp4) | Compare the timing of traffic flows on either side of the Saguenay River. |
+| Montréal | [Watch MP4 ↗](https://pouingne.github.io/academic-documents/Morning_Peak_Traffic_Dynamics_Montreal_WebLoop.mp4) | Markers show a 25% sample. The displayed trip counts are estimates obtained by multiplying sample counts by four. |
 
 The maps show simulated traffic. They illustrate network dynamics. Estimating a policy effect requires comparing a baseline with a specific alternative scenario.
 
