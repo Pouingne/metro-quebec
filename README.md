@@ -2,7 +2,7 @@
 
 **Dynamic traffic simulation in Québec** · [Pouingnè Palm](https://github.com/Pouingne)
 
-How does congestion spread through a road network during the morning commute? METRO-QUÉBEC uses [METROPOLIS](https://metropolis2.org/) to study how travellers adjust their routes and departure times as traffic conditions change.
+How does congestion spread through a road network during the morning commute? METRO-QUÉBEC is a collaborative research project that applies [METROPOLIS2](https://metropolis2.org/), a transport simulator developed by André de Palma and Lucas Javaudin, to urban regions in Québec.
 
 ## Morning peak simulations
 
@@ -23,10 +23,17 @@ The maps show simulated traffic. They illustrate network dynamics. Estimating a 
 
 ## Model and research materials
 
-I work on calibrating regional models and using them to evaluate transportation policies. [METROPOLIS](https://metropolis2.org/) provides the simulation software. This repository presents selected Québec applications and their public outputs.
+My contributions to METRO-QUÉBEC include preparing regional data, calibrating the models, running simulations and evaluating the economic effects of transportation policies.
 
 - [Québec–Lévis travel behaviour, 2017 and 2023](https://pouingne.github.io/academic-documents/Palm_OD_Quebec_Levis_2017_2023_Manuscript.pdf) · Manuscript
 - [Doctoral dissertation](https://pouingne.github.io/academic-documents/These_Pouingne_Palm_2026.pdf) · Université Laval, 2026
 - [Thesis defence slides](https://pouingne.github.io/academic-documents/Presentation_these_defense_final.pdf) · 2026
+
+## Acknowledgments and references
+
+I thank my collaborators on the Québec applications. The linked research documents identify the authors of each study. Credit for the [METROPOLIS2 simulator](https://metropolis2.org/about/) belongs to André de Palma and Lucas Javaudin.
+
+- de Palma, A., & Javaudin, L. (2025). *[METROPOLIS2](https://metropolis2.org/)* [Software].
+- Javaudin, L., & de Palma, A. (2024). *METROPOLIS2: Bridging theory and simulation in agent-based transport modeling*. Technical report, THEMA (Théorie Economique, Modélisation et Applications).
 
 [Browse all academic documents](https://github.com/Pouingne/academic-documents)
